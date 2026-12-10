@@ -19,6 +19,7 @@ The *Quanser SDK for Windows* supports the following Quanser hardware devices an
 - [Quanser QPIDe](https://www.quanser.com/products/qpide-data-acquisition-device/)
 
 The *Quanser SDK for Windows* also supports the following Quanser Interactive Labs (QLabs) virtual devices:
+- QLabs Virtual QArm Research
 - [QLabs Virtual Qube-Servo 3](https://www.quanser.com/products/qlabs-virtual-qube-servo-3/)
 - [QLabs Virtual QUBE-Servo 2](https://www.quanser.com/products/qlabs-virtual-qube-servo-2)
 - [QLabs Virtual Aero 2](https://www.quanser.com/products/qlabs-virtual-aero-2/)
