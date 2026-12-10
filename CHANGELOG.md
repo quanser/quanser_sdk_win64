@@ -11,6 +11,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+## [26.1.5465] - 2026-12-08
+### Added
+- Support for the following device:
+    - QArm Research
+
+### Changed
+- Serial communication protocol. A new "validate" option has been added to the Serial protocol. It allows validation of serial port parameters, such as baud rate and flow control, to be disabled for devices that do not report their capabilities correctly.
+- File communication protocol. On Windows, a host name can be added to the File protocol URI to form a proper UNC path. This makes network shares accessible via the File protocol.
+- Quanser Multimedia Python API. Support for getting the depth in meters from row-major greyscale images has been added.
+
+### Fixed
+- Quanser Hardware Python API. Exposed various enumerations (e.g., BufferOverflowMode, DigitalConfiguration, etc.) to the Hardware API.
+- Quanser Multimedia Python API. Exposed the Video3DDistortionModel enumeration to the multimedia API.
+- Quanser Image Processing Library. The image processing library in the Quanser SDK has been updated to include the proper header files as well as dependent third-party libraries.
+
+
 ## [26.0.5256] - 2026-05-19
 ### Added
 - Support for the following device:
